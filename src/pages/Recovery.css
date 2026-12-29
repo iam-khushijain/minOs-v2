@@ -1,0 +1,247 @@
+
+.recovery-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.recovery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.recovery-card {
+  background: white;
+  border-radius: 16px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.recovery-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #315640;
+}
+
+.recovery-heading svg {
+  color: #56866a;
+  flex-shrink: 0;
+}
+
+.recovery-heading h2 {
+  font-size: 20px;
+}
+
+.recovery-card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.breathing-area {
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.breathing-circle {
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  background: #56866a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 20px #e5ede2;
+  transition: transform 0.5s ease;
+}
+
+.breathing-circle h2 {
+  font-size: 38px;
+  margin-top: 8px;
+}
+
+.breathing-circle.phase-0 {
+  transform: scale(1.25);
+  transition: transform 4s ease;
+}
+
+.breathing-circle.phase-1 {
+  transform: scale(1.25);
+}
+
+.breathing-circle.phase-2 {
+  transform: scale(1);
+  transition: transform 6s ease;
+}
+
+.breathing-instructions,
+.cycle-count {
+  text-align: center;
+}
+
+.recovery-btn {
+  background: #365c48;
+  color: white;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.recovery-btn:hover {
+  background: #294936;
+}
+
+.recovery-outline-btn {
+  background: transparent;
+  color: #365c48;
+  border: 1px solid #cbdcc7;
+  padding: 12px 18px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.recovery-outline-btn:hover {
+  background: #e5ede2;
+}
+
+.grounding-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.grounding-step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f6f8f4;
+  border: 1px solid #e5ede2;
+  padding: 15px;
+  border-radius: 10px;
+  color: #365c48;
+  cursor: pointer;
+}
+
+.grounding-step input {
+  width: 18px;
+  height: 18px;
+  accent-color: #56866a;
+}
+
+.grounding-step.completed {
+  background: #e5ede2;
+}
+
+.grounding-step.completed span {
+  text-decoration: line-through;
+}
+
+.grounding-progress {
+  height: 9px;
+  background: #e5ede2;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.grounding-progress div {
+  height: 100%;
+  background: #56866a;
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+.grounding-message {
+  color: #365c48;
+  font-weight: 600;
+}
+
+.affirmation-card {
+  background: #e5ede2;
+}
+
+.affirmation-text {
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 24px;
+  font-style: italic;
+  color: #315640;
+  line-height: 1.6;
+}
+
+.affirmation-card p {
+  text-align: center;
+}
+
+.reflection-prompt {
+  background: #e5ede2;
+  padding: 16px;
+  border-radius: 10px;
+  color: #315640;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.reflection-input {
+  min-height: 140px;
+  width: 100%;
+  resize: vertical;
+  padding: 14px;
+  border: 1px solid #dce5d9;
+  border-radius: 10px;
+  outline-color: #56866a;
+  font: inherit;
+  color: #315640;
+}
+
+.reflection-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.reflection-actions button {
+  flex: 1;
+}
+
+.recovery-hint,
+.recovery-disclaimer {
+  font-size: 12px;
+  color: #64756b;
+  line-height: 1.6;
+}
+
+.recovery-disclaimer {
+  margin-top: 24px;
+}
+
+@media (max-width: 1000px) {
+  .recovery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .recovery-card {
+    padding: 18px;
+  }
+
+  .affirmation-text {
+    font-size: 20px;
+  }
+}

@@ -6,6 +6,7 @@ import MoodCheckIn from "./pages/MoodCheckIn";
 import Journal from "./pages/Journal";
 import Triggers from "./pages/Triggers";
 import Analytics from "./pages/Analytics";
+import Recovery from "./pages/Recovery";
 import "./App.css";
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
             <Route path="/journal" element={<Journal />} />
             <Route path="/triggers" element={<Triggers />} />
             <Route path="/analytics" element={<Analytics />} />
+            <Route path="/recovery" element={<Recovery />} />
           </Routes>
         </main>
       </div>
