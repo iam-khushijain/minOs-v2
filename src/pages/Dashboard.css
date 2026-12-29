@@ -1,0 +1,154 @@
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.welcome-section {
+  margin-bottom: 30px;
+  padding: 30px;
+  background: #e5ede2;
+  border-radius: 18px;
+}
+
+.welcome-section h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.stat-card svg {
+  color: #56866a;
+  margin-bottom: 15px;
+}
+
+.stat-card p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.stat-card h2 {
+  color: #315640;
+  font-size: 28px;
+}
+
+.section-title {
+  color: #315640;
+  font-size: 22px;
+  margin: 35px 0 18px;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.action-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #315640;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: 0.2s;
+}
+
+.action-card:hover {
+  background: #e5ede2;
+  transform: translateY(-3px);
+}
+
+.action-card svg {
+  color: #56866a;
+  flex-shrink: 0;
+}
+
+.action-card h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.action-card p {
+  font-size: 13px;
+}
+
+.action-arrow {
+  margin-left: auto;
+}
+
+.recent-section {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.recent-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #e5ede2;
+}
+
+.recent-card:last-child {
+  border-bottom: none;
+}
+
+.recent-card h3 {
+  color: #315640;
+  margin-bottom: 8px;
+}
+
+.recent-card p {
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.recent-card small {
+  color: #87968c;
+}
+
+.intensity-label {
+  background: #e5ede2;
+  color: #365c48;
+  padding: 8px 12px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 25px;
+}
+
+.empty-state a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #365c48;
+}
+
+@media (max-width: 800px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions-grid {
+    grid-template-columns: 1fr;
+  }
+}
